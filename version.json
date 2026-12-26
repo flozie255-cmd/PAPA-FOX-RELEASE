@@ -1,0 +1,201 @@
+{
+ "version": "3.39",
+ "news": [
+  {
+   "v": "3.39",
+   "text": [
+    "Charts on the map: every chart with printed coordinates now finds its place. If one way of placing it does not fit, the next one is tried (Vienna ILS 34 and the Vienna arrivals). In the few cases where only the coordinates and the variation are left, the card says that it may lie up to 1 NM off."
+   ]
+  },
+  {
+   "v": "3.38",
+   "text": [
+    "Charts on the map: approach charts that could not be placed (Vienna ILS 34) are placed now.",
+    "Ground: the way after landing ends at the stand, the taxi of the next flight is no longer drawn with it.",
+    "A part of the flight that nobody received is a dotted line, and no take-off time is made up from it.",
+    "Settings, About: Copy logs copies what the app did in the last hours as text, to send when something fails."
+   ]
+  },
+  {
+   "v": "3.37",
+   "text": [
+    "All Luxair flights: flights that left before the last sync stay in the plan of the day, also yesterday's."
+   ]
+  },
+  {
+   "v": "3.36",
+   "text": [
+    "The flown path of a flight that landed hours ago: after a dropped connection the app now asks again by itself, and the path appears before the lists of departures and arrivals are loaded."
+   ]
+  },
+  {
+   "v": "3.35",
+   "text": [
+    "Ground at Luxembourg: while the app is open, it writes down how Luxair's aircraft taxi there, also when you are not looking at the flight. So the way from the runway to the stand can still be seen later that day."
+   ]
+  },
+  {
+   "v": "3.34",
+   "text": [
+    "Charts on the map: a chart whose printed coordinates left open how it is turned (Vienna ILS 34) could lie at a wrong angle. Every chart now checks itself against its runways, its frame and its variation, and is laid right or not at all.",
+    "Airport facility chart: cranes, masts and areas stand more exactly in their place."
+   ]
+  },
+  {
+   "v": "3.33",
+   "text": [
+    "Charts on the map: the wind arrow beside the chart now points where the wind blows on the map, north up. In the flight display it stays as seen from the nose."
+   ]
+  },
+  {
+   "v": "3.32",
+   "text": [
+    "Charts on the map: pull the card up, or tap it, for one, two and three rows of what the aircraft sends: speeds, height, vertical speed, wind, selected height, heading, autopilot mode, Mach, temperature and QNH. The aircraft stays in sight on the chart meanwhile."
+   ]
+  },
+  {
+   "v": "3.31",
+   "text": [
+    "Approach charts on the map: the aircraft now also appears in the height profile of approaches to a displaced threshold, such as Madrid 32R.",
+    "Ground: every ground and parking chart of the airport can be chosen, and more airports fit, large ones such as Madrid too.",
+    "Charts on the map: a tap on the chart hides the bars at the top and the bottom, the next tap brings them back.",
+    "Landing: heights now end at the threshold elevation of the runway, no longer at the airport elevation.",
+    "Family view: its settings now have an Update field with what is new, and a reminder after one week, two weeks, four weeks and so on."
+   ],
+   "family": {
+    "en": [
+     "New: updates can be installed right here in the settings."
+    ],
+    "de": [
+     "Neu: Updates lassen sich direkt hier in den Einstellungen installieren."
+    ],
+    "fr": [
+     "Nouveau : les mises à jour s’installent directement ici, dans les réglages."
+    ]
+   }
+  },
+  {
+   "v": "3.30",
+   "text": [
+    "New: follow an aircraft on the ground. Tap Ground beside STAR, transition, approach and SID, and the airport's ground chart lies on the map with the aircraft taxiing on it, after landing and before departure. Where nobody receives it on the ground, it stays at the last place seen.",
+    "The path of a flight is remembered, also after closing the app, and its last minutes before landing are filled in."
+   ]
+  },
+  {
+   "v": "3.29",
+   "text": [
+    "Following a flight: after leaving the app for a moment, the map and the live position go on at once. Before, they could hang.",
+    "Charts on the map: no cut-off coloured strip at the edge of the sheet any more."
+   ]
+  },
+  {
+   "v": "3.28",
+   "text": [
+    "Charts on the map: the edge of each sheet stays clear while you move the map, and the aircraft stays in sight on the title of a chart too.",
+    "The list of charts opens right above its switch and no longer runs out of the screen."
+   ]
+  },
+  {
+   "v": "3.27",
+   "text": [
+    "Following a flight: STAR, transition, approach and SID now stand in the second step, when you tap or pull up the card. The small card is as simple as before.",
+    "The flown path of an aircraft comes back by itself when the free live service drops out for a moment."
+   ]
+  },
+  {
+   "v": "3.26",
+   "text": [
+    "Charts on the map: while you follow a flight, STAR, transition, approach and SID from Lido can be laid on the map, at their true place. You see the aircraft and its track on the chart, and on approach charts in the height profile too.",
+    "Landing: the display now stays through touchdown and rollout. Runway, distance to the threshold and height above the field are shown on final, and the speed runs down on the runway.",
+    "Go-around: after a landing the app keeps looking for five minutes. If the aircraft flies again, \"Going around\" appears and the landing time is worked out anew.",
+    "Landing times are more exact: the app learns from past flights by aircraft type, distance, wind, runway and route.",
+    "NOTAMs: more Q codes are known."
+   ],
+   "family": {
+    "en": [
+     "Landing: you now see the aircraft touch down and slow to a stop on the runway."
+    ],
+    "de": [
+     "Landung: Man sieht jetzt, wie das Flugzeug aufsetzt und auf der Landebahn abbremst."
+    ],
+    "fr": [
+     "Atterrissage : on voit maintenant l’avion se poser et freiner sur la piste."
+    ]
+   }
+  },
+  {
+   "v": "3.25",
+   "text": [
+    "NOTAMs: the Q code is now read together with the text, as a second opinion. An ILS or glide path that is out is recognised in more wordings.",
+    "NOTAMs that only say something works again stand under \"Back to normal\" and no longer count as closed or out of service.",
+    "\"TWY A EAST OF RWY 30 CLSD\" closes the taxiway, no longer the runway.",
+    "NOTAM briefing: changes to the coding table of an approach open the chart of that approach.",
+    "Far more NOTAMs begin with what they are about: \"VOR YQX out of service\", \"RWY 30 · PAPI out of service\", \"Restricted area EDR312 not active\".",
+    "Fire category: \"LEVEL 5\" is read like \"CAT 5\"."
+   ]
+  },
+  {
+   "v": "3.24",
+   "text": [
+    "NOTAM briefing: charts are there almost at once, also after the app was closed. They are prepared ahead for the next days.",
+    "NOTAM briefing: pull an open NOTAM down to see only its title and more of the chart, pull it up for the whole text. New minima stand in the title.",
+    "Approach charts: the minima, waypoints and procedures a NOTAM is about are marked, with an arrow.",
+    "Taxiways and intersections in NOTAMs are found in many more forms: TWY 'T', INT TAKE-OFF DB, TWY DELTA, TWY-CL-LGT FOR A1. \"TWY D BTN DM AND P\" colours only that part.",
+    "An outer marker out of service no longer counts as \"no ILS\", and new OCA figures count without the word \"increased\".",
+    "Charts: all cranes and obstacles stand on the airport facility chart at once. The cross on a NOTAM leads back to the list, and swiping never shows a black page."
+   ]
+  },
+  {
+   "v": "3.23",
+   "text": [
+    "Family view: \"Follow live\" follows the flight, not the registration. If the aircraft is swapped at the last minute, the app looks for the Luxair aircraft that really flies the route at that time.",
+    "Family view: a late flight waiting at the gate says how late it is, and a flight of another airline or an earlier one on the same route is never shown instead."
+   ],
+   "family": {
+    "en": [
+     "The right aircraft is found even if it is swapped at the last minute."
+    ],
+    "de": [
+     "Das richtige Flugzeug wird auch gefunden, wenn es kurzfristig getauscht wird."
+    ],
+    "fr": [
+     "Le bon avion est trouvé même s’il est changé à la dernière minute."
+    ]
+   }
+  },
+  {
+   "v": "3.22",
+   "text": [
+    "Family view: \"Follow live\" shows the flight inside the app, with the map, the height and the cockpit display, and goes on to the next flight by itself. Flightradar24 is still one tap away.",
+    "Briefing: a round + beside \"Airports\" adds an airport, with the keyboard already open. The field in the page is gone, so holding or swiping there no longer hits it."
+   ],
+   "family": {
+    "en": [
+     "“Follow live” shows the flight inside the app: map, height and cockpit."
+    ],
+    "de": [
+     "„Live verfolgen“ zeigt den Flug direkt in der App: Karte, Höhe und Cockpit."
+    ],
+    "fr": [
+     "« Suivre en direct » montre le vol dans l’application : carte, altitude et cockpit."
+    ]
+   }
+  },
+  {
+   "v": "3.21",
+   "text": [
+    "NOTAM briefing: a tap on a NOTAM shows the whole original, from its number and the Q line to F and G, with the times it is valid written out above.",
+    "NOTAMs that announce the closure of a runway (\"CLOSURE RWY 13R/31L\") now count as a closed runway, and \"RWY 10L/R\" as both runways.",
+    "NOTAM briefing: arrivals open the chart of the runway in the text, RNP T its own chart, higher minima never the transitions chart.",
+    "NOTAM briefing: clearer lines, the same for several runways in one line, and the military part of an airport in a group of its own."
+   ]
+  },
+  {
+   "v": "3.20",
+   "text": [
+    "An airport you type in on the Briefing page: the page goes straight to it, on every kind of day. 3-letter codes work too (FRA).",
+    "Faster: Logbook and Duty times open quicker, and a tap while a page is still coming in is no longer lost."
+   ]
+  }
+ ]
+}
